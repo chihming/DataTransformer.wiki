@@ -1,6 +1,6 @@
-Given an **[TrainFile]** and **[TestFile]** with corresponding profile (feature) data **[RelationData]**:
+### Input
 
-**[TrainFile]**
+Rating data **[TrainFile]**
 ```csv
 9::userA::movieA::5
 4::userA::movieB::10
@@ -9,7 +9,8 @@ Given an **[TrainFile]** and **[TestFile]** with corresponding profile (feature)
 8::userC::movieC::11
 3::userD::movieA::2
 ```
-**[TestFile]**
+
+Rating data **[TestFile]**
 ```csv
 4::userB::movieC::8
 7::userD::movieC::11
@@ -23,7 +24,7 @@ rating::user::item::age::Genre
 5::userB::itemB::29::Action|Comedy|Drama
 ```
 
-### Supported Instructions:
+### Instructions:
 * `-task 'data2rel'`: convert data to libFM relational format
 * `-infile [InputFile].train,[InputFile].test`: train/test file names, split by ','
 * `-target 0`: get column 0 as mapping data
@@ -41,14 +42,16 @@ rating::user::item::age::Genre
 python DataEncode.py -task 'data2rel' -infile [InputFile].train,[InputFile].test -sep '::' -target 0 -relfile [RelationFile] -rsep '::' -rtarget 0 -ofile [Outputfile] -cat 1,2 -msep '|' -head 1
 ```
 
-We get one **[Outputfile]** encoded file:
+### Output
+
+Encoding data **[Outputfile]**
 ```csv
 0 0:1 4:0.5 5:0.5
 0 1:1 6:0.33 4:0.33 5:0.33
 0 2:1 7:1
 0 3:1 4:1
 ```
-One **[Outputfile].train** file:
+Mapping data **[Outputfile].train**
 ```csv
 0
 1
@@ -57,7 +60,7 @@ One **[Outputfile].train** file:
 2
 0
 ```
-One **[Outputfile].test** file:
+Mapping data **[Outputfile].test**
 ```csv
 2
 2
