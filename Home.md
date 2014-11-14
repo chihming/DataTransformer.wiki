@@ -9,7 +9,7 @@ rating::user::movie::time
 8::userC::movieC::11
 3::userD::movieA::2
 ```
-* Sparse data: <target> <label>:<value> <label>:<value> <label>:<value> ...
+* Sparse data: \<target\> \<label\>:\<value\> \<label\>:\<value\> \<label\>:\<value\> ...
 ```csv
 9 1:1 5:1 8:5
 4 1:1 6:1 8:10
