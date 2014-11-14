@@ -23,7 +23,7 @@ rating::user::item::age::Genre
 5::userB::itemB::29::Action|Comedy|Drama
 ```
 
-## Supported Instructions:
+### Supported Instructions:
 * `-task 'data2rel'`: convert data to libFM relational format
 * `-infile [InputFile].train,[InputFile].test`: train/test file names, split by ','
 * `-target 0`: get column 0 as mapping data
