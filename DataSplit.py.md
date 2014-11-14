@@ -36,9 +36,9 @@ python DataSplit.py -infile [InputFile] -outfile [OutputFile] -target 0 -sep '::
 4::userC::movieA::8
 8::userC::movieC::11
 3::userD::movieA::2
+7::userD::movieC::11
 ```
 **[OutputFile].test**
 ```csv
 4::userB::movieC::8
-7::userD::movieC::11
 ```
