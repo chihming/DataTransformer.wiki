@@ -1,6 +1,6 @@
-Given the '::'-separated data.
+### Input
 
-**[InputFile]**
+'::'-separated data **[InputFile]**
 ```csv
 rating::user::movie::time
 9::userA::movieA::5
@@ -13,7 +13,7 @@ rating::user::movie::time
 7::userD::movieC::11
 ```
 
-### Supported Instructions
+### Instructions
 * `-infile [InputFile]`: input file name
 * `-outfile [OutputFile]`: output file name
 * `-target 0`: split data according to column 1
@@ -21,11 +21,12 @@ rating::user::movie::time
 * `-ratio 0.8:0.2:0.5`: split targets to 80%/20% as training/testing, 50% of testing data for training
 * `-header 1`: skip header
 
+### Command
 ```python
 python DataSplit.py -infile [InputFile] -outfile [OutputFile] -target 0 -sep '::' -ratio 0.8:0.2:0.5 -header 1
 ```
 
-It's able to get one **[OutputFile].train** and one **[OutputFile].test**.
+## Output
 
 **[OutputFile].train**
 ```csv
