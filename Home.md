@@ -18,5 +18,4 @@ rating::user::movie::time
 8 3:1 7:1 8:11
 3 4:1 5:1 8:2
 ```
-* Relation data: Please refer to ...
-* *Steffen Rendle (2013): Scaling Factorization Machines to Relational Data, in Proceedings of the 39th international conference on Very Large Data Bases (VLDB 2013)*
+* Relation data: Please refer to *Steffen Rendle (2013): Scaling Factorization Machines to Relational Data, in Proceedings of the 39th international conference on Very Large Data Bases (VLDB 2013)*
