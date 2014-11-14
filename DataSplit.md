@@ -1,4 +1,6 @@
-Given the '::'-separated data **[InputFile]**:
+Given the '::'-separated data.
+
+**[InputFile]**
 ```csv
 rating::user::movie::time
 9::userA::movieA::5
