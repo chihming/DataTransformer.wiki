@@ -36,6 +36,7 @@ rating::user::item::age::Genre
 * `-msep '|'`: split multi-labeled features by '|'
 * `-header 1`: skip header
 
+### Command 
 ```python
 python DataEncode.py -task 'data2rel' -infile [InputFile].train,[InputFile].test -sep '::' -target 0 -relfile [RelationFile] -rsep '::' -rtarget 0 -ofile [Outputfile] -cat 1,2 -msep '|' -head 1
 ```
