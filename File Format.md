@@ -1,13 +1,16 @@
 ### File Format
-* **General** data: *xxx*-separated data such as *Comma*-separated columns (.csv) and *Tab*-separated columns (.tsv).
+* **General** data: \<label\>\<sep\>\<label\>\<sep\>\<label\>...
+
+\<sep\>-separated data such as *Comma*-separated columns (.csv). 
+
 ```csv
-rating::user::movie::time
-9::userA::movieA::5
-4::userA::movieB::10
-5::userB::movieB::3
-4::userC::movieA::8
-8::userC::movieC::11
-3::userD::movieA::2
+rating,user,movie,time
+9,userA,movieA,5
+4,userA,movieB,10
+5,userB,movieB,3
+4,userC,movieA,8
+8,userC,movieC,11
+3,userD,movieA,2
 ```
 * **Sparse** data: \<target\> \<label\>:\<value\> \<label\>:\<value\> \<label\>:\<value\> ...
 ```csv
