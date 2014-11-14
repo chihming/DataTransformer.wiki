@@ -44,7 +44,7 @@ python DataEncode.py -task 'data2rel' -infile [InputFile].train,[InputFile].test
 
 ### Output
 
-Encoding data **[Outputfile]**
+Encoded data **[Outputfile]**
 ```csv
 0 0:1 4:0.5 5:0.5
 0 1:1 6:0.33 4:0.33 5:0.33
