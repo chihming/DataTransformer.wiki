@@ -2,6 +2,7 @@
 
 Rating data **[TrainFile]**
 ```csv
+rating::user::movie::position
 9::userA::movieA::5
 4::userA::movieB::10
 5::userB::movieB::3
@@ -12,6 +13,7 @@ Rating data **[TrainFile]**
 
 Rating data **[TestFile]**
 ```csv
+rating::user::movie::position
 4::userB::movieC::8
 7::userD::movieC::11
 ```
