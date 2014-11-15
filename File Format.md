@@ -13,6 +13,8 @@ rating,user,movie,time
 3,userD,movieA,2
 ```
 * **Sparse** data: \<target\> \<label\>:\<value\> \<label\>:\<value\> \<label\>:\<value\> ...
+
+note. label here shall be numerical value
 ```csv
 9 1:1 5:1 8:5
 4 1:1 6:1 8:10
