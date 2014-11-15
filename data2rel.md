@@ -29,7 +29,7 @@ movieC::Action|Comedy|Drama
 ### Instructions:
 * `-task 'data2rel'`: convert data to libFM relational format
 * `-infile [InputFile].train,[InputFile].test`: train/test file names, split by ','
-* `-target w`: get column w as mapping data
+* `-target 2`: get column 2 as mapping data
 * `-relfile [RelationFile]`: relational data file name (must be unique data)
 * `-rtarget 0`: get column 0 as mapping target
 * `-outfile [OutputFile]`: output file name (automatically get [OutputFile]/[OutputFile].train/[OutputFile].test)
