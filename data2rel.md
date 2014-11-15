@@ -18,10 +18,10 @@ Rating data **[TestFile]**
 
 Movie info **[RelationData]**
 ```csv
-rating::user::item::age::Genre
-9::userA::itemA::18::Comedy|Drama
-4::userA::itemB::18::Action|Comedy|Drama
-5::userB::itemB::29::Action|Comedy|Drama
+Movie::Genre
+movieA::Comedy|Drama
+movieB::Action|Comedy|Drama
+movieC::Action|Comedy|Drama
 ```
 
 ### Instructions:
@@ -39,17 +39,16 @@ rating::user::item::age::Genre
 
 ### Command 
 ```python
-python DataEncode.py -task 'data2rel' -infile [InputFile].train,[InputFile].test -sep '::' -target 0 -relfile [RelationFile] -rsep '::' -rtarget 0 -ofile [Outputfile] -cat 1,2 -msep '|' -head 1
+python DataEncode.py -task 'data2rel' -infile [InputFile].train,[InputFile].test -sep '::' -target 2 -relfile [RelationFile] -rsep '::' -rtarget 0 -ofile [Outputfile] -cat 0,1 -msep '|' -head 1
 ```
 
 ### Output
 
 Encoded data **[Outputfile]**
 ```csv
-0 0:1 4:0.5 5:0.5
-0 1:1 6:0.33 4:0.33 5:0.33
-0 2:1 7:1
-0 3:1 4:1
+0 0:1 3:0.5 5:0.5
+0 1:1 4:0.33 3:0.33 6:0.33
+0 2:1 4:0.33 3:0.33 6:0.33
 ```
 Mapping data **[Outputfile].train**
 ```csv
