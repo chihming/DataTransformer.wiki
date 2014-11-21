@@ -14,8 +14,9 @@ rating::user::movie::time
 ```
 
 ### Instructions
+* `-task 'dsplit'`: split data into [OutputFile].train,[OutputFile].test
 * `-infile [InputFile]`: input file name
-* `-outfile [OutputFile]`: output file name
+* `-outfile [OutputFile].train,[OutputFile].test`: output file name
 * `-target 0`: split data according to column 1
 * `-sep '::'`: split data by '::'
 * `-ratio 0.8:0.2:0.5`: split targets to 80%/20% as training/testing, give 50% data of testing targets for training
@@ -23,7 +24,7 @@ rating::user::movie::time
 
 ### Command
 ```python
-python DataSplit.py -infile [InputFile] -outfile [OutputFile] -target 0 -sep '::' -ratio 0.8:0.2:0.5 -header 1
+python DataProcess.py -task 'dsplit' -infile [InputFile] -outfile [OutputFile].train,[OutputFile].test -target 0 -sep '::' -ratio 0.8:0.2:0.5 -header 1
 ```
 
 ## Output
