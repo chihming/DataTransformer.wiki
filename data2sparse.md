@@ -1,6 +1,6 @@
 ### Input
 
-Training rating data **[OutputFile].train**
+Training rating data **[InputFile].train**
 ```csv
 9::userA::movieA::5
 4::userA::movieB::10
@@ -9,7 +9,7 @@ Training rating data **[OutputFile].train**
 8::userC::movieC::11
 3::userD::movieA::2
 ```
-Testing rating data **[OutputFile].test**
+Testing rating data **[InputFile].test**
 ```csv
 4::userB::movieC::8
 7::userD::movieC::11
